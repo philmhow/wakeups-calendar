@@ -1,6 +1,6 @@
 # Privacy Policy — WakeUps: Oilfield Calendar
 
-**Last updated: 2 November 2026**
+**Last updated: 29 December 2026**
 
 WakeUps: Oilfield Calendar keeps your rotation schedule, calendar events,
 reminders and hitch log on your own phone.
@@ -14,7 +14,8 @@ because it has no way to make a network connection of its own.**
 A copy of your data can end up somewhere else only in these ways, and each is
 explained below:
 
-- You **share your dates** with someone, using your phone's share menu.
+- You **share your dates** with someone, as a picture or a message, using
+  your phone's share menu.
 - You **export your year** as a picture, PDF or calendar file, and send or
   save it somewhere you choose.
 - You **send your roster to family** with Connect, as a code they scan or a
@@ -32,8 +33,8 @@ under "Purchases".
 
 ## What the app stores, and where
 
-Everything you enter is stored in a database file inside the app's own
-private storage on your device. That is:
+Everything you enter is stored inside the app's own private storage on your
+device, in a database file and a settings file. That is:
 
 - your rotation pattern, including the blocks of a mixed roster, and crew
   changes you have moved earlier or later;
@@ -46,10 +47,10 @@ private storage on your device. That is:
   information that you enter yourself;
 - rosters other people have shared with you through Connect (their name and
   their rotation), and the name you send your own roster under;
-- your settings: theme, accent colour, whether you travel out the day before
+- your settings: theme, accent colour, calendar look, whether you travel out the day before
   your first shift, and whether you sleep before travelling home;
 - a few notes the app keeps for itself: which version's "What's new" card
-  you have seen, and, to pick a good time to ask for a rating, how many
+  you have seen, whether you have been told about the calendar looks, and, to pick a good time to ask for a rating, how many
   times it has asked and when it last asked.
 
 If calendar sync is on, the app also stores which calendar it writes to, that
@@ -92,7 +93,7 @@ services' own scanner, which needs no camera permission from WakeUps.
 ## Purchases
 
 The app is free. WakeUps Pro is an optional one-time purchase that unlocks the
-home screen widget, reminders, extra accent colours, exporting your year, the
+home screen widget, reminders, extra calendar looks and accent colours, exporting your year, the
 hitch log, calendar sync, and sending your roster with Connect.
 
 When you buy Pro, you pay through Google Play. Google processes the payment
@@ -138,11 +139,21 @@ phone, and you can delete existing backups from the same place.
 
 ## Sharing your dates
 
-The calendar has a share button that writes a short message with your next
-dates, such as "home Thu 12 Nov, back to work Thu 26 Nov". Tapping it opens
-your phone's own share menu, and you choose the app and the person it goes to.
-That app sends the message, not this one. Nothing is shared unless you tap
-the button and pick where it goes.
+The calendar has a share button with two choices:
+
+- **A picture** of your countdown. It shows today's date, whether you are on
+  days, on nights or at home, how many wake-ups or days are left, the day you
+  go home or back to work, and which day of the hitch or days off it is. It
+  carries no notes, no events and no name.
+- **A short message** with your next dates, such as "home Thu 12 Nov, back to
+  work Thu 26 Nov".
+
+Either one opens your phone's own share menu, and you choose the app and the
+person it goes to. That app sends it, not this one. Nothing is shared unless
+you tap the button and pick where it goes.
+
+To share the picture, WakeUps writes it to its own cache folder first, as it
+does with an export (see below). The next share replaces it.
 
 ## Exporting your year
 
@@ -216,7 +227,7 @@ permission away in Android's settings at any time.
 In Settings you can save a backup file and restore from one. The file holds
 your rotation, the days you marked and their notes, day types, crew changes
 you moved, events, reminders, the hitch log, the rosters others shared with
-you, and your theme, accent colour and travel settings. It leaves out the
+you, and your theme, accent colour, calendar look and travel settings. It leaves out the
 name you send your own roster under, which shared roster is marked on your
 calendar, calendar sync's settings and its list of entries (which only mean
 something on the phone they were made on), and the app's own notes about
@@ -232,7 +243,9 @@ network connection. We never receive your backup files.
 ## The home screen widget
 
 The optional home screen widget (part of WakeUps Pro) shows the same rotation
-status the app itself does. It is drawn on your device from the same local
+status the app itself does, in the look you pick, and at some sizes the title
+of an event you have that day. Anyone who can see your home screen can see it.
+It is drawn on your device from the same local
 data — nothing about placing or viewing it sends anything anywhere.
 
 ## What the app does not do
@@ -248,7 +261,7 @@ data — nothing about placing or viewing it sends anything anywhere.
   you point the camera at.
 - The app itself sells or transfers no data to anyone, for any purpose, and
   sends nothing to us. The only things that leave it are what you choose to
-  send or save: a message with your dates, an exported file, a Connect code
+  send or save: a picture or message with your dates, an exported file, a Connect code
   or file, a backup file, or the entries calendar sync writes into a
   calendar you pick.
 
